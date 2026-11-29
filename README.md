@@ -10,6 +10,6 @@ Keep learning. Still foolish.
 #### Contact Me
 - E-mail: [dorowolf314@gmail.com](mailto:dorowolf314@gmail.com)
 - QQ: 3498509239
-- Discord: DoroWolf
+- Discord: dorowolf
 
 ![@DoroWolf](https://github-readme-stats.vercel.app/api?username=dorowolf&count_private=true&show_icons=true&theme=tokyonight)
