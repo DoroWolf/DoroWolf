@@ -8,7 +8,7 @@ WHAT R U LOOKING ABOUT?
 Keep learning. Still foolish.
 
 #### Contact Me
-- E-mail: [dorowolf314(at)gmail.com](mailto:dorowolf314@gmail.com)
+- E-mail: [dorowolf314@gmail.com](mailto:dorowolf314@gmail.com)
 - QQ: 3498509239
 - Discord: DoroWolf
 
